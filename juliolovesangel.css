@@ -1,0 +1,207 @@
+ h1
+
+{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:100px;
+  font-style: normal;
+  border-style: solid;
+  border-color: rgb(255, 255, 0);
+  background-color: rgb(255, 255, 0);
+  margin:-10px;
+  border-bottom-left-radius:  20px ;
+  border-color: rgb(0, 0, 0);
+  border-bottom-right-radius:  20px ;
+
+
+
+
+  border-style: solid
+}
+
+  h2
+{
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: underline rgb(255, 255, 0);
+  
+
+
+
+}
+
+  p
+{
+
+  font-family: "Oxygen", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  margin-left:20px ;
+  margin-right: 20px;
+
+   
+    
+
+
+
+
+
+
+
+}
+
+  body
+{
+
+  background-color: rgb(255, 255, 255);
+
+
+
+
+
+
+
+}
+
+
+
+  #peo
+{
+  display: block;
+
+  width:150px;
+
+  border-style:solid ;
+
+  border-radius:0px ;
+
+  border-color: rgb(81, 0, 255);
+
+  right:500px ;
+
+}
+
+  #peito
+{
+
+  border-style: solid;
+
+  display: block;
+
+  width:150px ;
+
+  border-radius:0px ;
+
+  border-color: rgb(81,0,255 );
+
+  margin-top: 20px;
+
+  right:500px ;
+
+}
+
+
+  #zeo
+{
+
+  border-style:solid;
+
+  border-radius:10px;
+
+  border-color:rgb(0, 0, 0) ;
+
+  width:100px ;
+  height:100px ;
+
+}
+
+  #yo
+
+{
+
+  width:120px ;
+
+
+
+
+
+
+
+}
+
+  #tope
+{
+  margin-top: 20px;
+
+
+}
+
+
+  .pixelify-sans-pene {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+ 
+ 
+ 
+ 
+  font-style: normal;
+}
+
+img
+
+{
+  border-color:rgb(255, 255, 0) ;
+  border-radius:15px ;
+  border-style: solid;
+  margin-left: 43%;
+
+
+
+}
+footer
+{
+  color:rgb(128, 128, 128);
+
+
+
+
+}
+#fa
+{
+  border-radius: 15px;
+  border-color:white ;
+  border-style: solid;
+
+
+
+}
+#af
+{
+  border-radius: 15px;
+  border-color:white ;
+  border-style: solid;
+
+
+
+
+
+
+}
+#as
+{
+  border-radius: 15px;
+  border-color:white ;
+  border-style: solid;
+
+
+
+
+
+
+
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
